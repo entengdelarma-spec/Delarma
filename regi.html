@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION PAGE</title>
+    <link rel="stylesheet" href="regi.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    
+    <div id="header">
+        <h1>Enteng's Website</h1>
+        <img src="images.jpg" alt="Logo" class="logo">
+    </div>
+        
+    
+
+    <div id="navigation">
+        <a href="index.html">Home</a>
+        <a href="regi.html">Registration</a>
+        <a href="log.html">Log In</a>
+        <a href="contact.html">Contact</a>
+        <a href="About.html">About Us</a>
+        <a href="help.html">Help Page</a>
+        <a href="https://www.google.com/">Exit Point</a>
+    </div>
+
+
+
+
+    <div id="content">
+        <div id="content">
+        <div class="container">
+
+  <!-- Registration Form -->
+  <div class="box">
+    <h2>Registration</h2>
+
+    <form id="regForm">
+      First Name:
+      <input type="text" id="fname" required>
+
+      Middle Name:
+      <input type="text" id="mname">
+
+      Last Name:
+      <input type="text" id="lname" required>
+
+      Age:
+      <input type="number" id="age" required>
+
+      Email:
+      <input type="email" id="email" required>
+
+      <button type="button" onclick="register()">Register</button>
+    </form>
+  </div>
+
+  <!-- Display Details -->
+  <div class="box">
+    <h2>Registered Details</h2>
+    <div id="output"></div>
+  </div>
+
+</div>
+
+ </div>
+</div>
+        
+    </div>
+
+    <div id="footer">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Tiktok</a>
+        <a href="#">Gmail</a>
+
+    </div>
+<script src="regi.js"></script>
+</body>
+</html>
